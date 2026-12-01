@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard da Conta</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Dashboard da Conta</h1>
+
+    <h2>Consultar conta</h2>
+
+    <form method="POST">
+
+        <label>Número da conta:</label>
+
+        <input type="number" name="numero" min="1" step="1" required>
+
+        <button type="submit">Consultar</button>
+
+    </form>
+
+    {% if mensagem %}
+        <p>{{ mensagem }}</p>
+    {% endif %}
+
+    <hr>
+
+    <a href="/dashboard">Voltar</a>
+
+{% if conta %}
+
+    <hr>
+
+    <h2>Informações da conta</h2>
+
+    <p>Cliente: {{ conta.cliente.nome }}</p>
+
+    <p>Número: {{ conta.numero }}</p>
+
+    <p>Tipo: {{ conta.tipo }}</p>
+
+    <p>Saldo atual: R$ {{ "%.2f" | format(conta.saldo) }}</p>
+
+    <hr>
+
+    <h2>Análise financeira</h2>
+
+    <div class="graficos">
+
+        {% for grafico in graficos %}
+
+            <div>
+                {{ grafico | safe }}
+            </div>
+
+        {% endfor %}
+
+    </div>
+
+{% endif %}
+
+</body>
+</html>

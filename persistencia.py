@@ -5,7 +5,7 @@ from cliente import Cliente
 from corrente import ContaCorrente
 from poupanca import ContaPoupanca
 from transacao import Transacao
-
+from datetime import datetime
 
 ARQUIVO_DADOS = "dados.json"
 
@@ -14,7 +14,8 @@ def transacao_para_dict(transacao):
     return {
         "tipo": transacao.tipo,
         "valor": transacao.valor,
-        "conta_relacionada": transacao.conta_relacionada
+        "conta_relacionada": transacao.conta_relacionada,
+        "data": transacao.data.isoformat()
     }
 
 
@@ -44,7 +45,7 @@ def conta_para_dict(conta):
     }
 
 
-def salvar_dados(agencia, clientes):
+def salvar_dados(agencia, clientes, caminho=ARQUIVO_DADOS):
     clientes_json = []
 
     for cliente in clientes:
@@ -70,7 +71,7 @@ def salvar_dados(agencia, clientes):
     }
 
     with open(
-        ARQUIVO_DADOS,
+        caminho,
         "w",
         encoding="utf-8"
     ) as arquivo:
@@ -155,22 +156,22 @@ def carregar_dados():
         )
 
         # Recupera o histórico de transações
+        # Recupera o histórico de transações
         for dados_transacao in dados_conta.get(
-            "historico_transacoes",
-            []
+            "historico_transacoes", []
         ):
+            data_recuperada = datetime.fromisoformat(
+                dados_transacao["data"]
+            )
 
             transacao = Transacao(
                 dados_transacao["tipo"],
                 dados_transacao["valor"],
-                dados_transacao.get(
-                    "conta_relacionada"
-                )
+                data_recuperada,
+                dados_transacao.get("conta_relacionada")
             )
 
-            conta._historico_transacoes.append(
-                transacao
-            )
+            conta._historico_transacoes.append(transacao)
 
         agencia.adicionar_conta(conta)
 

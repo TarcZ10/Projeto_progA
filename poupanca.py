@@ -10,11 +10,19 @@ class ContaPoupanca(Conta):
     def tipo(self):
         return "Poupança"
 
-    def aplicar_rendimento(self):
-        rendimento = self._saldo * self.__taxa_rendimento
-        self._saldo += rendimento
 
-        transacao = Transacao("Rendimento",rendimento)
+    def aplicar_rendimento(self, data):
+        rendimento = round(
+            self._saldo * self.__taxa_rendimento, 2
+        )
+
+        transacao = Transacao(
+            "Rendimento",
+            rendimento,
+            data
+        )
+
+        self._saldo += rendimento
 
         self._historico_transacoes.append(transacao)
 

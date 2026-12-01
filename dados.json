@@ -1,16 +1,40 @@
 {
     "clientes": [
         {
-            "nome": "Jonathas Santos",
-            "cpf": "118",
-            "telefone": "79",
-            "salario": 1620.0
+            "nome": "Ana",
+            "cpf": "001",
+            "telefone": "790001",
+            "salario": 3500.0
         },
         {
-            "nome": "Tarcísio",
-            "cpf": "111",
+            "nome": "Bruno",
+            "cpf": "002",
+            "telefone": "790002",
+            "salario": 4800.0
+        },
+        {
+            "nome": "Carla",
+            "cpf": "003",
+            "telefone": "790003",
+            "salario": 6200.0
+        },
+        {
+            "nome": "Daniel",
+            "cpf": "004",
+            "telefone": "790004",
+            "salario": 2800.0
+        },
+        {
+            "nome": "Jonathas Santos Alves",
+            "cpf": "005955",
+            "telefone": "(79) 99659-9537",
+            "salario": 15000.0
+        },
+        {
+            "nome": "Eduardo",
+            "cpf": "33",
             "telefone": "79",
-            "salario": 200.0
+            "salario": 40000.0
         }
     ],
     "agencia": {
@@ -19,65 +43,1569 @@
         "contas": [
             {
                 "numero": 1,
-                "saldo": 750.0,
+                "saldo": 974.9299999999998,
                 "tipo": "Corrente",
-                "titular_cpf": "118",
+                "titular_cpf": "001",
                 "historico_transacoes": [
                     {
                         "tipo": "Depósito",
-                        "valor": 500.0,
-                        "conta_relacionada": null
+                        "valor": 2625.0,
+                        "conta_relacionada": null,
+                        "data": "2026-01-05T00:00:00"
                     },
                     {
-                        "tipo": "Transferência recebida",
-                        "valor": 250.0,
-                        "conta_relacionada": 3
+                        "tipo": "Saque",
+                        "valor": 2560.65,
+                        "conta_relacionada": null,
+                        "data": "2026-01-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-01-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 2625.0,
+                        "conta_relacionada": null,
+                        "data": "2026-02-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 2679.35,
+                        "conta_relacionada": null,
+                        "data": "2026-02-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 2625.0,
+                        "conta_relacionada": null,
+                        "data": "2026-03-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 1112.69,
+                        "conta_relacionada": null,
+                        "data": "2026-03-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 100.0,
+                        "conta_relacionada": 2,
+                        "data": "2026-03-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-03-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 2625.0,
+                        "conta_relacionada": null,
+                        "data": "2026-04-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 2962.28,
+                        "conta_relacionada": null,
+                        "data": "2026-04-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 100.0,
+                        "conta_relacionada": 2,
+                        "data": "2026-04-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-04-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 2625.0,
+                        "conta_relacionada": null,
+                        "data": "2026-05-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 3311.42,
+                        "conta_relacionada": null,
+                        "data": "2026-05-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 100.0,
+                        "conta_relacionada": 2,
+                        "data": "2026-05-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-05-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 2625.0,
+                        "conta_relacionada": null,
+                        "data": "2026-06-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 2783.6099999999997,
+                        "conta_relacionada": null,
+                        "data": "2026-06-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 2625.0,
+                        "conta_relacionada": null,
+                        "data": "2026-07-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 2625.0,
+                        "conta_relacionada": null,
+                        "data": "2026-07-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 2625.0,
+                        "conta_relacionada": null,
+                        "data": "2026-08-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 1588.41,
+                        "conta_relacionada": null,
+                        "data": "2026-08-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 100.0,
+                        "conta_relacionada": 2,
+                        "data": "2026-08-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-08-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 2625.0,
+                        "conta_relacionada": null,
+                        "data": "2026-09-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 2551.8,
+                        "conta_relacionada": null,
+                        "data": "2026-09-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 100.0,
+                        "conta_relacionada": 2,
+                        "data": "2026-09-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-09-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 2625.0,
+                        "conta_relacionada": null,
+                        "data": "2026-10-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 2580.98,
+                        "conta_relacionada": null,
+                        "data": "2026-10-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 100.0,
+                        "conta_relacionada": 2,
+                        "data": "2026-10-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-10-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 2625.0,
+                        "conta_relacionada": null,
+                        "data": "2026-11-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 3387.75,
+                        "conta_relacionada": null,
+                        "data": "2026-11-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-11-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 2625.0,
+                        "conta_relacionada": null,
+                        "data": "2026-12-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 1591.13,
+                        "conta_relacionada": null,
+                        "data": "2026-12-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 100.0,
+                        "conta_relacionada": 2,
+                        "data": "2026-12-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-12-28T00:00:00"
                     }
                 ]
             },
             {
                 "numero": 2,
-                "saldo": 750.0,
+                "saldo": 4044.750000000001,
                 "tipo": "Poupança",
-                "titular_cpf": "111",
+                "titular_cpf": "001",
                 "historico_transacoes": [
                     {
-                        "tipo": "Transferência recebida",
-                        "valor": 500.0,
-                        "conta_relacionada": 3
-                    },
-                    {
                         "tipo": "Depósito",
-                        "valor": 500.0,
-                        "conta_relacionada": null
+                        "valor": 875.0,
+                        "conta_relacionada": null,
+                        "data": "2026-01-05T00:00:00"
                     },
                     {
                         "tipo": "Saque",
-                        "valor": 250.0,
-                        "conta_relacionada": null
+                        "valor": 369.7,
+                        "conta_relacionada": null,
+                        "data": "2026-01-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 2.53,
+                        "conta_relacionada": null,
+                        "data": "2026-01-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 875.0,
+                        "conta_relacionada": null,
+                        "data": "2026-02-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 418.46,
+                        "conta_relacionada": null,
+                        "data": "2026-02-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 4.82,
+                        "conta_relacionada": null,
+                        "data": "2026-02-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 875.0,
+                        "conta_relacionada": null,
+                        "data": "2026-03-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 506.58,
+                        "conta_relacionada": null,
+                        "data": "2026-03-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 100.0,
+                        "conta_relacionada": 1,
+                        "data": "2026-03-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 7.19,
+                        "conta_relacionada": null,
+                        "data": "2026-03-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 875.0,
+                        "conta_relacionada": null,
+                        "data": "2026-04-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 355.12,
+                        "conta_relacionada": null,
+                        "data": "2026-04-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 100.0,
+                        "conta_relacionada": 1,
+                        "data": "2026-04-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 10.32,
+                        "conta_relacionada": null,
+                        "data": "2026-04-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 875.0,
+                        "conta_relacionada": null,
+                        "data": "2026-05-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 615.07,
+                        "conta_relacionada": null,
+                        "data": "2026-05-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 100.0,
+                        "conta_relacionada": 1,
+                        "data": "2026-05-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 12.17,
+                        "conta_relacionada": null,
+                        "data": "2026-05-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 875.0,
+                        "conta_relacionada": null,
+                        "data": "2026-06-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 924.66,
+                        "conta_relacionada": null,
+                        "data": "2026-06-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 11.99,
+                        "conta_relacionada": null,
+                        "data": "2026-06-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 875.0,
+                        "conta_relacionada": null,
+                        "data": "2026-07-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 837.08,
+                        "conta_relacionada": null,
+                        "data": "2026-07-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 12.24,
+                        "conta_relacionada": null,
+                        "data": "2026-07-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 875.0,
+                        "conta_relacionada": null,
+                        "data": "2026-08-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 577.89,
+                        "conta_relacionada": null,
+                        "data": "2026-08-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 100.0,
+                        "conta_relacionada": 1,
+                        "data": "2026-08-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 14.28,
+                        "conta_relacionada": null,
+                        "data": "2026-08-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 875.0,
+                        "conta_relacionada": null,
+                        "data": "2026-09-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 637.31,
+                        "conta_relacionada": null,
+                        "data": "2026-09-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 100.0,
+                        "conta_relacionada": 1,
+                        "data": "2026-09-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 16.04,
+                        "conta_relacionada": null,
+                        "data": "2026-09-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 875.0,
+                        "conta_relacionada": null,
+                        "data": "2026-10-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 829.69,
+                        "conta_relacionada": null,
+                        "data": "2026-10-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 100.0,
+                        "conta_relacionada": 1,
+                        "data": "2026-10-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 16.85,
+                        "conta_relacionada": null,
+                        "data": "2026-10-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 875.0,
+                        "conta_relacionada": null,
+                        "data": "2026-11-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 854.0,
+                        "conta_relacionada": null,
+                        "data": "2026-11-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 17.04,
+                        "conta_relacionada": null,
+                        "data": "2026-11-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 875.0,
+                        "conta_relacionada": null,
+                        "data": "2026-12-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 375.28,
+                        "conta_relacionada": null,
+                        "data": "2026-12-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 100.0,
+                        "conta_relacionada": 1,
+                        "data": "2026-12-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 20.12,
+                        "conta_relacionada": null,
+                        "data": "2026-12-28T00:00:00"
                     }
                 ]
             },
             {
                 "numero": 3,
-                "saldo": 750.0,
+                "saldo": 9156.59,
                 "tipo": "Corrente",
-                "titular_cpf": "111",
+                "titular_cpf": "002",
                 "historico_transacoes": [
                     {
                         "tipo": "Depósito",
-                        "valor": 1500.0,
-                        "conta_relacionada": null
+                        "valor": 3600.0,
+                        "conta_relacionada": null,
+                        "data": "2026-01-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 2331.09,
+                        "conta_relacionada": null,
+                        "data": "2026-01-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-01-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 3600.0,
+                        "conta_relacionada": null,
+                        "data": "2026-02-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 2807.03,
+                        "conta_relacionada": null,
+                        "data": "2026-02-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-02-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 3600.0,
+                        "conta_relacionada": null,
+                        "data": "2026-03-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 3545.63,
+                        "conta_relacionada": null,
+                        "data": "2026-03-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-03-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 3600.0,
+                        "conta_relacionada": null,
+                        "data": "2026-04-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 4050.85,
+                        "conta_relacionada": null,
+                        "data": "2026-04-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-04-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 3600.0,
+                        "conta_relacionada": null,
+                        "data": "2026-05-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 1740.5,
+                        "conta_relacionada": null,
+                        "data": "2026-05-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-05-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 3600.0,
+                        "conta_relacionada": null,
+                        "data": "2026-06-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 3177.38,
+                        "conta_relacionada": null,
+                        "data": "2026-06-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-06-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 3600.0,
+                        "conta_relacionada": null,
+                        "data": "2026-07-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 4231.93,
+                        "conta_relacionada": null,
+                        "data": "2026-07-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-07-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 3600.0,
+                        "conta_relacionada": null,
+                        "data": "2026-08-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 1698.53,
+                        "conta_relacionada": null,
+                        "data": "2026-08-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-08-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 3600.0,
+                        "conta_relacionada": null,
+                        "data": "2026-09-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 2639.39,
+                        "conta_relacionada": null,
+                        "data": "2026-09-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-09-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 3600.0,
+                        "conta_relacionada": null,
+                        "data": "2026-10-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 1994.49,
+                        "conta_relacionada": null,
+                        "data": "2026-10-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-10-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 3600.0,
+                        "conta_relacionada": null,
+                        "data": "2026-11-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 3244.52,
+                        "conta_relacionada": null,
+                        "data": "2026-11-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-11-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 3600.0,
+                        "conta_relacionada": null,
+                        "data": "2026-12-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 2462.07,
+                        "conta_relacionada": null,
+                        "data": "2026-12-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-12-28T00:00:00"
+                    }
+                ]
+            },
+            {
+                "numero": 4,
+                "saldo": 9517.369999999999,
+                "tipo": "Corrente",
+                "titular_cpf": "003",
+                "historico_transacoes": [
+                    {
+                        "tipo": "Depósito",
+                        "valor": 4650.0,
+                        "conta_relacionada": null,
+                        "data": "2026-01-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 2794.14,
+                        "conta_relacionada": null,
+                        "data": "2026-01-15T00:00:00"
                     },
                     {
                         "tipo": "Transferência enviada",
+                        "valor": 150.0,
+                        "conta_relacionada": 5,
+                        "data": "2026-01-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-01-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 4650.0,
+                        "conta_relacionada": null,
+                        "data": "2026-02-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 1984.7,
+                        "conta_relacionada": null,
+                        "data": "2026-02-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 150.0,
+                        "conta_relacionada": 5,
+                        "data": "2026-02-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-02-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 4650.0,
+                        "conta_relacionada": null,
+                        "data": "2026-03-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 4140.58,
+                        "conta_relacionada": null,
+                        "data": "2026-03-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 150.0,
+                        "conta_relacionada": 5,
+                        "data": "2026-03-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-03-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 4650.0,
+                        "conta_relacionada": null,
+                        "data": "2026-04-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 4781.71,
+                        "conta_relacionada": null,
+                        "data": "2026-04-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 150.0,
+                        "conta_relacionada": 5,
+                        "data": "2026-04-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-04-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 4650.0,
+                        "conta_relacionada": null,
+                        "data": "2026-05-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 2264.76,
+                        "conta_relacionada": null,
+                        "data": "2026-05-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 150.0,
+                        "conta_relacionada": 5,
+                        "data": "2026-05-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-05-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 4650.0,
+                        "conta_relacionada": null,
+                        "data": "2026-06-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 5932.49,
+                        "conta_relacionada": null,
+                        "data": "2026-06-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 150.0,
+                        "conta_relacionada": 5,
+                        "data": "2026-06-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-06-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 4650.0,
+                        "conta_relacionada": null,
+                        "data": "2026-07-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 4276.22,
+                        "conta_relacionada": null,
+                        "data": "2026-07-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 150.0,
+                        "conta_relacionada": 5,
+                        "data": "2026-07-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-07-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 4650.0,
+                        "conta_relacionada": null,
+                        "data": "2026-08-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 2834.23,
+                        "conta_relacionada": null,
+                        "data": "2026-08-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 150.0,
+                        "conta_relacionada": 5,
+                        "data": "2026-08-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-08-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 4650.0,
+                        "conta_relacionada": null,
+                        "data": "2026-09-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 2736.79,
+                        "conta_relacionada": null,
+                        "data": "2026-09-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 150.0,
+                        "conta_relacionada": 5,
+                        "data": "2026-09-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-09-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 4650.0,
+                        "conta_relacionada": null,
+                        "data": "2026-10-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 4911.4,
+                        "conta_relacionada": null,
+                        "data": "2026-10-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 150.0,
+                        "conta_relacionada": 5,
+                        "data": "2026-10-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-10-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 4650.0,
+                        "conta_relacionada": null,
+                        "data": "2026-11-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 4725.11,
+                        "conta_relacionada": null,
+                        "data": "2026-11-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 150.0,
+                        "conta_relacionada": 5,
+                        "data": "2026-11-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-11-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 4650.0,
+                        "conta_relacionada": null,
+                        "data": "2026-12-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 2980.5,
+                        "conta_relacionada": null,
+                        "data": "2026-12-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência enviada",
+                        "valor": 150.0,
+                        "conta_relacionada": 5,
+                        "data": "2026-12-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Taxa de manutenção",
+                        "valor": 10.0,
+                        "conta_relacionada": null,
+                        "data": "2026-12-28T00:00:00"
+                    }
+                ]
+            },
+            {
+                "numero": 5,
+                "saldo": 6230.709999999999,
+                "tipo": "Poupança",
+                "titular_cpf": "003",
+                "historico_transacoes": [
+                    {
+                        "tipo": "Depósito",
+                        "valor": 1550.0,
+                        "conta_relacionada": null,
+                        "data": "2026-01-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 1550.0,
+                        "conta_relacionada": null,
+                        "data": "2026-01-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 150.0,
+                        "conta_relacionada": 4,
+                        "data": "2026-01-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 0.75,
+                        "conta_relacionada": null,
+                        "data": "2026-01-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 1550.0,
+                        "conta_relacionada": null,
+                        "data": "2026-02-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 925.0,
+                        "conta_relacionada": null,
+                        "data": "2026-02-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 150.0,
+                        "conta_relacionada": 4,
+                        "data": "2026-02-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 4.63,
+                        "conta_relacionada": null,
+                        "data": "2026-02-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 1550.0,
+                        "conta_relacionada": null,
+                        "data": "2026-03-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 927.51,
+                        "conta_relacionada": null,
+                        "data": "2026-03-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 150.0,
+                        "conta_relacionada": 4,
+                        "data": "2026-03-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 8.51,
+                        "conta_relacionada": null,
+                        "data": "2026-03-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 1550.0,
+                        "conta_relacionada": null,
+                        "data": "2026-04-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 1094.65,
+                        "conta_relacionada": null,
+                        "data": "2026-04-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 150.0,
+                        "conta_relacionada": 4,
+                        "data": "2026-04-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 11.58,
+                        "conta_relacionada": null,
+                        "data": "2026-04-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 1550.0,
+                        "conta_relacionada": null,
+                        "data": "2026-05-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 1802.25,
+                        "conta_relacionada": null,
+                        "data": "2026-05-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 150.0,
+                        "conta_relacionada": 4,
+                        "data": "2026-05-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 11.13,
+                        "conta_relacionada": null,
+                        "data": "2026-05-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 1550.0,
+                        "conta_relacionada": null,
+                        "data": "2026-06-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 1148.06,
+                        "conta_relacionada": null,
+                        "data": "2026-06-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 150.0,
+                        "conta_relacionada": 4,
+                        "data": "2026-06-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 13.95,
+                        "conta_relacionada": null,
+                        "data": "2026-06-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 1550.0,
+                        "conta_relacionada": null,
+                        "data": "2026-07-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 1602.88,
+                        "conta_relacionada": null,
+                        "data": "2026-07-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 150.0,
+                        "conta_relacionada": 4,
+                        "data": "2026-07-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 14.5,
+                        "conta_relacionada": null,
+                        "data": "2026-07-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 1550.0,
+                        "conta_relacionada": null,
+                        "data": "2026-08-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 760.9,
+                        "conta_relacionada": null,
+                        "data": "2026-08-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 150.0,
+                        "conta_relacionada": 4,
+                        "data": "2026-08-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 19.27,
+                        "conta_relacionada": null,
+                        "data": "2026-08-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 1550.0,
+                        "conta_relacionada": null,
+                        "data": "2026-09-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 992.43,
+                        "conta_relacionada": null,
+                        "data": "2026-09-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 150.0,
+                        "conta_relacionada": 4,
+                        "data": "2026-09-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 22.9,
+                        "conta_relacionada": null,
+                        "data": "2026-09-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 1550.0,
+                        "conta_relacionada": null,
+                        "data": "2026-10-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 847.95,
+                        "conta_relacionada": null,
+                        "data": "2026-10-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 150.0,
+                        "conta_relacionada": 4,
+                        "data": "2026-10-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 27.28,
+                        "conta_relacionada": null,
+                        "data": "2026-10-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 1550.0,
+                        "conta_relacionada": null,
+                        "data": "2026-11-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 1795.78,
+                        "conta_relacionada": null,
+                        "data": "2026-11-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 150.0,
+                        "conta_relacionada": 4,
+                        "data": "2026-11-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 26.94,
+                        "conta_relacionada": null,
+                        "data": "2026-11-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 1550.0,
+                        "conta_relacionada": null,
+                        "data": "2026-12-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 914.32,
+                        "conta_relacionada": null,
+                        "data": "2026-12-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Transferência recebida",
+                        "valor": 150.0,
+                        "conta_relacionada": 4,
+                        "data": "2026-12-20T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 31.0,
+                        "conta_relacionada": null,
+                        "data": "2026-12-28T00:00:00"
+                    }
+                ]
+            },
+            {
+                "numero": 6,
+                "saldo": 1031.23,
+                "tipo": "Poupança",
+                "titular_cpf": "004",
+                "historico_transacoes": [
+                    {
+                        "tipo": "Depósito",
+                        "valor": 700.0,
+                        "conta_relacionada": null,
+                        "data": "2026-01-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 700.0,
+                        "conta_relacionada": null,
+                        "data": "2026-01-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 0.0,
+                        "conta_relacionada": null,
+                        "data": "2026-01-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 700.0,
+                        "conta_relacionada": null,
+                        "data": "2026-02-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 598.37,
+                        "conta_relacionada": null,
+                        "data": "2026-02-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 0.51,
+                        "conta_relacionada": null,
+                        "data": "2026-02-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 700.0,
+                        "conta_relacionada": null,
+                        "data": "2026-03-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 651.24,
+                        "conta_relacionada": null,
+                        "data": "2026-03-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 0.75,
+                        "conta_relacionada": null,
+                        "data": "2026-03-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 700.0,
+                        "conta_relacionada": null,
+                        "data": "2026-04-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 377.95,
+                        "conta_relacionada": null,
+                        "data": "2026-04-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 2.37,
+                        "conta_relacionada": null,
+                        "data": "2026-04-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 700.0,
+                        "conta_relacionada": null,
+                        "data": "2026-05-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 660.35,
+                        "conta_relacionada": null,
+                        "data": "2026-05-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 2.58,
+                        "conta_relacionada": null,
+                        "data": "2026-05-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 700.0,
+                        "conta_relacionada": null,
+                        "data": "2026-06-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 627.79,
+                        "conta_relacionada": null,
+                        "data": "2026-06-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 2.95,
+                        "conta_relacionada": null,
+                        "data": "2026-06-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 700.0,
+                        "conta_relacionada": null,
+                        "data": "2026-07-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 308.87,
+                        "conta_relacionada": null,
+                        "data": "2026-07-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 4.92,
+                        "conta_relacionada": null,
+                        "data": "2026-07-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 700.0,
+                        "conta_relacionada": null,
+                        "data": "2026-08-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 455.12,
+                        "conta_relacionada": null,
+                        "data": "2026-08-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 6.17,
+                        "conta_relacionada": null,
+                        "data": "2026-08-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 700.0,
+                        "conta_relacionada": null,
+                        "data": "2026-09-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 870.09,
+                        "conta_relacionada": null,
+                        "data": "2026-09-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 5.35,
+                        "conta_relacionada": null,
+                        "data": "2026-09-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 700.0,
+                        "conta_relacionada": null,
+                        "data": "2026-10-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 519.06,
+                        "conta_relacionada": null,
+                        "data": "2026-10-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 6.28,
+                        "conta_relacionada": null,
+                        "data": "2026-10-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 700.0,
+                        "conta_relacionada": null,
+                        "data": "2026-11-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 768.88,
+                        "conta_relacionada": null,
+                        "data": "2026-11-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 5.97,
+                        "conta_relacionada": null,
+                        "data": "2026-11-28T00:00:00"
+                    },
+                    {
+                        "tipo": "Depósito",
+                        "valor": 700.0,
+                        "conta_relacionada": null,
+                        "data": "2026-12-05T00:00:00"
+                    },
+                    {
+                        "tipo": "Saque",
+                        "valor": 874.03,
+                        "conta_relacionada": null,
+                        "data": "2026-12-15T00:00:00"
+                    },
+                    {
+                        "tipo": "Rendimento",
+                        "valor": 5.13,
+                        "conta_relacionada": null,
+                        "data": "2026-12-28T00:00:00"
+                    }
+                ]
+            },
+            {
+                "numero": 7,
+                "saldo": 500.0,
+                "tipo": "Corrente",
+                "titular_cpf": "005955",
+                "historico_transacoes": [
+                    {
+                        "tipo": "Depósito",
                         "valor": 500.0,
-                        "conta_relacionada": 2
-                    },
-                    {
-                        "tipo": "Transferência enviada",
-                        "valor": 250.0,
-                        "conta_relacionada": 1
+                        "conta_relacionada": null,
+                        "data": "2026-12-01T00:00:00"
                     }
                 ]
             }

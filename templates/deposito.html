@@ -21,10 +21,15 @@
             placeholder="Valor do depósito"
         >
         <br><br>
-        <button type="submit">
-            Depositar
-        </button>
-    </form>
+    <label>Data do depósito:</label>
+
+    <input type="date" name="data" required>
+
+    <br><br>        
+            <button type="submit">
+                Depositar
+            </button>
+        </form>
 
     {% if sucesso == True %}
         <h2>Depósito realizado!</h2>

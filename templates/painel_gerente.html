@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard do Gerente</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <style>
+        .graficos {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        @media (max-width: 800px) {
+            .graficos {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>Dashboard do Gerente</h1>
+
+    <h2>Análise financeira da agência</h2>
+
+    <a href="/dashboard">Voltar</a>
+
+    <hr>
+
+    <div class="graficos">
+
+        {% for grafico in graficos %}
+
+            <div>
+                {{ grafico | safe }}
+            </div>
+
+        {% endfor %}
+
+    </div>
+
+</body>
+</html>

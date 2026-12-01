@@ -23,7 +23,7 @@
         <p>Telefone: {{ conta.cliente.telefone }}</p>
         
         <h3>Financeiro</h3>
-        <p>Saldo: R$ {{ conta.saldo }}</p>
+        <p>Saldo: R$ {{ "%.2f"|format(conta.saldo) }}</p>
         
         <h3>Histórico de Transações</h3>
         <ul>

@@ -1,8 +1,15 @@
-from flask import Flask, render_template, request, redirect, url_for
+from flask import Flask, render_template, request, redirect, url_for, send_file
 from cliente import Cliente
 from corrente import ContaCorrente
 from poupanca import ContaPoupanca
 from persistencia import salvar_dados, carregar_dados
+from datetime import datetime
+from pathlib import Path
+from persistencia import ARQUIVO_DADOS
+from dashboard import (
+    gerar_graficos_gerente,
+    gerar_graficos_conta
+)
 
 app = Flask(__name__)
 
@@ -91,39 +98,63 @@ def consultar_saldo():
         
     return render_template("consultar_saldo.html", conta=conta_encontrada)
 
+
 @app.route("/depositar", methods=["GET", "POST"])
 def depositar():
     conta_encontrada = None
     sucesso = None
+
     if request.method == "POST":
         numero = int(request.form["numero"])
         valor = float(request.form["valor"])
+
+        data = datetime.fromisoformat(request.form["data"])
+
         conta_encontrada = agencia_001.buscar_conta(numero)
 
         if conta_encontrada is not None:
-            sucesso, novo_saldo = conta_encontrada.depositar(valor)
+            sucesso, novo_saldo = conta_encontrada.depositar(valor, data)
 
             if sucesso:
                 salvar_dados(agencia_001, clientes)
 
-    return render_template("deposito.html", conta=conta_encontrada, sucesso=sucesso)
+    return render_template(
+        "deposito.html",
+        conta=conta_encontrada,
+        sucesso=sucesso
+    )
+
+
 
 @app.route("/sacar", methods=["GET", "POST"])
 def sacar():
     conta_encontrada = None
     sucesso = None
+
     if request.method == "POST":
         numero = int(request.form["numero"])
         valor = float(request.form["valor"])
+
+        data = datetime.fromisoformat(request.form["data"])
+
         conta_encontrada = agencia_001.buscar_conta(numero)
 
-    if conta_encontrada is not None:
-        sucesso, novo_saldo = conta_encontrada.sacar(valor)
+        if conta_encontrada is not None:
+            sucesso, novo_saldo = conta_encontrada.sacar(valor, data)
 
-        if sucesso:
-            salvar_dados(agencia_001, clientes)
+            if sucesso:
+                salvar_dados(agencia_001, clientes)
+            else:
+                sucesso = False
+        else:
+            sucesso = False
 
-    return render_template("saque.html", conta=conta_encontrada, sucesso=sucesso)
+    return render_template(
+        "saque.html",
+        conta=conta_encontrada,
+        sucesso=sucesso
+    )
+
 
 @app.route("/procurar-conta", methods=["GET", "POST"])
 def procurar():
@@ -133,6 +164,7 @@ def procurar():
         conta_encontrada = agencia_001.buscar_conta(numero)
 
     return render_template("procurar_conta.html", conta=conta_encontrada)
+
 
 @app.route("/transferir", methods=["GET", "POST"])
 def transferir():
@@ -145,11 +177,16 @@ def transferir():
         numero_destino = int(request.form["numero_destino"])
         valor = float(request.form["valor"])
 
+        data = datetime.fromisoformat(request.form["data"])
+
         conta_origem = agencia_001.buscar_conta(numero_origem)
         conta_destino = agencia_001.buscar_conta(numero_destino)
 
         if conta_origem is not None and conta_destino is not None and conta_origem.numero != conta_destino.numero:
-            sucesso = conta_origem.transferir(valor, conta_destino)
+
+            sucesso = conta_origem.transferir(
+                valor, data, conta_destino
+            )
 
             if sucesso:
                 salvar_dados(agencia_001, clientes)
@@ -163,6 +200,7 @@ def transferir():
         sucesso=sucesso
     )
 
+
 @app.route("/patrimonio")
 def patrimonio():
     total = agencia_001.calcular_patrimonio_total()
@@ -170,4 +208,72 @@ def patrimonio():
         "patrimonio.html",
         agencia=agencia_001,
         total=total
+    )
+
+@app.route("/painel-gerente")
+def painel_gerente():
+
+    graficos = gerar_graficos_gerente()
+
+    return render_template(
+        "painel_gerente.html",
+        graficos=graficos
+    )
+
+@app.route("/dashboard")
+def dashboard():
+    return render_template("dashboard.html")
+
+
+
+@app.route("/dashboard-conta", methods=["GET", "POST"])
+def dashboard_conta():
+
+    mensagem = None
+    conta = None
+    graficos = []
+
+    if request.method == "POST":
+
+        try:
+            numero = int(request.form.get("numero", ""))
+
+        except ValueError:
+            mensagem = "Informe um número de conta válido."
+
+        else:
+            conta = agencia_001.buscar_conta(numero)
+
+            if conta is None:
+                mensagem = "Conta não encontrada."
+
+            else:
+                graficos = gerar_graficos_conta(
+                    conta.numero,
+                    conta.cliente.cpf
+                )
+
+    return render_template(
+        "dashboard_conta.html",
+        mensagem=mensagem,
+        conta=conta,
+        graficos=graficos
+    )
+
+
+@app.route("/backup")
+def backup():
+
+    caminho = Path(ARQUIVO_DADOS).resolve()
+
+    data_hora = datetime.now().strftime(
+        "%Y-%m-%d_%H-%M-%S"
+    )
+
+    nome_backup = f"backup_dados_{data_hora}.json"
+
+    return send_file(
+        caminho,
+        as_attachment=True,
+        download_name=nome_backup
     )

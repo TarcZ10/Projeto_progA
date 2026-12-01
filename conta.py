@@ -1,5 +1,5 @@
 from transacao import Transacao
-
+from datetime import datetime
 
 class Conta():
     def __init__(self, numero, cliente):
@@ -31,38 +31,38 @@ class Conta():
     def exibir_historico_saldo(self):
         return self.saldo, self.historico_transacoes
 
-    def depositar(self, valor):
-        if valor > 0:  
+    def depositar(self, valor, data):
+        if valor > 0 :  
+            transacao = Transacao("Depósito", valor, data)
             self._saldo = self._saldo + valor
 
-            transacao = Transacao("Depósito", valor)
             self._historico_transacoes.append(transacao)
 
             return True, self._saldo 
         
         return False, self._saldo 
 
-    def sacar(self, valor_saque):
+    def sacar(self, valor_saque, data):
         if valor_saque <= 0 or valor_saque > self._saldo: 
             return False, self._saldo 
         elif self._saldo >= valor_saque:
+            transacao = Transacao("Saque", valor_saque, data)
             self._saldo = self._saldo - valor_saque 
 
-            transacao = Transacao("Saque", valor_saque)
             self._historico_transacoes.append(transacao)
 
             return True, self._saldo 
         
 
-    def transferir(self, valor, conta_destino):
+    def transferir(self, valor, data, conta_destino):
         if valor > 0 and self._saldo >= valor:
+            transacao_enviada = Transacao( "Transferência enviada",valor, data, conta_destino.numero)
 
+            transacao_recebida = Transacao("Transferência recebida",valor,data, self.numero)
+            
             self._saldo -= valor
             conta_destino._saldo += valor
 
-            transacao_enviada = Transacao( "Transferência enviada",valor,conta_destino.numero)
-
-            transacao_recebida = Transacao("Transferência recebida",valor,self.numero)
 
             self._historico_transacoes.append(transacao_enviada)
 
